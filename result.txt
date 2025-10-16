@@ -1,0 +1,45 @@
+PS D:\Dev\ai> py -3.12 d:/Dev/ai/lab2.py                                        
+>> 
+[nltk_data] Downloading package punkt to
+[nltk_data]     C:\Users\Enkhtaivan\AppData\Roaming\nltk_data...
+[nltk_data]   Package punkt is already up-to-date!
+[nltk_data] Downloading package stopwords to
+[nltk_data]     C:\Users\Enkhtaivan\AppData\Roaming\nltk_data...
+[nltk_data]   Package stopwords is already up-to-date!
+Loaded 3233 tokens.
+
+Top 20 word combinations (by PMI):
+    selfnorm - nnrmsnormhiddendim
+    adrian - tam
+    moeexperts - moetopk
+    skip - connection
+    normalization - layers
+    project - gutenberg
+    rms - norm
+    would - modify
+    forward - method
+    cos - sin
+    grouped - query
+    rotary - positional
+    machine - learning
+    sublayer - implemented
+    positional - encoding
+    modify - code
+    learning - rate
+    dropout - superinit
+    batch - size
+    mlp - sublayer
+
+Trained Word2Vec on 500 unique words.
+
+Word Clusters:
+
+Cluster 3: model, transformer, attention, models, hiddendim, training
+
+Cluster 5: lesson, pytorch, text, mask, output, using, token, input, def, use, seqlen, tokens, tokenizer, next, building
+
+Cluster 1: language, tensor, function, encoding, create, httpswwwgutenbergorgebookstxtutf, mlp, nnlinearhiddendim, architecture, class, train, since, causal, positional, number
+
+Cluster 4: minicourse, grouped, gutenberg, cos, key, applies, padding, sequences, words, processing, understanding, creating, selfheaddim, module, intermediatedim
+
+Cluster 2: day, content, datasource, rotarypositionalencoding, across, following, several, connection, youve, form, capabilities, research, position, context, algorithm
